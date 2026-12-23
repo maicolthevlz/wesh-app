@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala WESH</title>
+<link rel="stylesheet" href="/guest.css">
+<script src="/guest.js" defer></script>
+</head>
+<body>
+<header><b id="room">Sala WESH</b><span id="you"></span></header>
+<p class="note">Conexión local sin cifrar. Esto no es un chat privado de WESH: otra persona conectada a esta red podría ver lo que se envía. No compartas contraseñas ni datos sensibles.</p>
+<main id="app">
+  <form id="join" class="card">
+    <h1>Entrar a la sala</h1>
+    <label for="name">Tu nombre</label>
+    <input id="name" maxlength="40" required autocomplete="nickname">
+    <label for="pin">Código de 6 dígitos que muestra quien abrió la sala</label>
+    <input id="pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required autocomplete="off">
+    <button type="submit">Entrar</button>
+  </form>
+</main>
+<p id="status" role="status"></p>
+</body>
+</html>

@@ -1,0 +1,7 @@
+Mapa sin conexion de WESH Safe
+
+Datos: Natural Earth, https://www.naturalearthdata.com
+"All versions of Natural Earth raster + vector map data found on this website are in the public domain."
+Capas: ne_50m_admin_0_countries, ne_50m_lakes, ne_10m_admin_1_states_provinces_lines,
+ne_10m_populated_places_simple (https://github.com/nvkelso/natural-earth-vector).
+Generado con scripts/offline-map.py (coordenadas a 0,01 grados). No incluye calles.

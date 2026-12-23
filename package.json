@@ -1,0 +1,29 @@
+{
+  "name": "wesh",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "android:sync": "npm run build && cap sync android",
+    "test:web": "node tests/e2e/web-smoke.mjs",
+    "test:sqlite": "python3 -m unittest discover -s native -p test_migrations.py"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/cli": "8.7.1",
+    "@capacitor/core": "8.6.3",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "private": true,
+  "devDependencies": {
+    "@fontsource/hanken-grotesk": "5.3.1",
+    "@fontsource/saira-semi-condensed": "5.3.1",
+    "playwright": "1.65.2"
+  },
+  "overrides": {
+    "tar": "8.1.7"
+  }
+}

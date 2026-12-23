@@ -1,0 +1,184 @@
+.radar-beacons {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.radar-beacon {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--esm);
+  border-radius: 50%;
+  background: var(--g1);
+  translate: -50% -50%;
+}
+
+.rfoot label {
+  color: var(--tinta2);
+}
+
+.rfoot .bt {
+  align-items: center;
+}
+
+[hidden] { display: none !important; }
+.chat-setup { border-bottom: 1px solid var(--g3); }
+.chat-contacts { display: flex; gap: 8px; overflow: auto; padding: 8px 16px; flex: 0 0 auto; }
+.chat-contacts:empty { display: none; }
+.chat-session { font-size: var(--t1); color: var(--tinta2); }
+#chat-log { min-height: 116px; }
+#chat-log .bub { white-space: pre-wrap; }
+.chat-receipt { display: block; text-align: right; padding: 2px 5px; }
+.account-panel { margin-top:16px; border-top:1px solid var(--g3); padding-top:16px; }
+.account-panel h2 { color:var(--tinta); margin:4px 0; }
+.account-row { display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; text-align:left; background:var(--g2); border:1px solid var(--g3); padding:12px; border-radius:12px; color:inherit; }
+.account-row small { display:block; margin-top:5px; color:var(--tinta2); }
+.account-panel label { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.account-password { display:flex; align-items:stretch; gap:6px; }
+.account-password input { flex:1; min-width:0; }
+.account-password button { flex:none; }
+.account-panel .checkline { flex-direction:row; align-items:center; }
+.account-panel .checkline input { width:auto; min-width:auto; }
+.cloud-avatar { width:88px; height:88px; border-radius:50%; object-fit:cover; border:1px solid var(--esm); }
+.account-panel a.btn { text-decoration:none; text-align:center; }
+#settings-ad { padding-top:6px; border:1px solid var(--g3); text-align:center; }
+/* Nexus 2.0: six-digit comparison shown on both phones before a new contact is stored. */
+.pairing { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; background: rgb(0 0 0 / .55); }
+.pairing-card { width: min(420px, 100%); background: var(--g1); border: 1px solid var(--esm); border-radius: var(--r); padding: 20px; color: var(--tinta); }
+.pairing-card h2 { margin: 0; font-family: var(--f-titulo); }
+.pairing-code { margin: 4px 0; font-family: var(--f-titulo); font-size: 2.6rem; letter-spacing: .12em; text-align: center; font-variant-numeric: tabular-nums; color: var(--esm); }
+#advanced, #identity-details, #manual-session { margin-top: 12px; }
+#advanced > summary, #identity-details > summary, #manual-session > summary { cursor: pointer; color: var(--tinta2); }
+#nexus-transport-list:empty { display: none; }
+.consent-card { margin: 0 16px 12px; background: var(--g2); border: 1px solid var(--esm); border-radius: var(--r); }
+.consent-card h2 { margin: 0; font-family: var(--f-titulo); font-size: 1.05rem; }
+.consent-card .row { display: flex; gap: 8px; flex-wrap: wrap; }
+/* Chats 2.0: quoted replies, reactions and message options. */
+.bub .quote { display: block; border-left: 3px solid var(--esm); padding-left: 6px; }
+.m .reactions { display: flex; gap: 4px; flex-wrap: wrap; margin: 2px 8px 0; }
+.m .reactions .chip { padding: 2px 8px; border-radius: 999px; border: 1px solid var(--esm); font-size: .9rem; }
+.m .reactions .chip.p { background: var(--g2); }
+.msg-menu { margin: 4px 8px; }
+.msg-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.comp-note { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+/* WESH Live: the call bar stays visible while a call rings or is on. */
+.call-bar { margin: 0 16px 12px; background: var(--g2); border: 1px solid var(--esm); border-radius: var(--r); }
+.call-bar .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.call-video { position: relative; margin: 0 16px 12px; min-height: 180px; border-radius: var(--r); background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.call-video[hidden] { display: none; }
+.call-video .remote { display: block; width: 100%; max-height: 52vh; object-fit: contain; }
+.call-video .call-wait { padding: 24px 16px; text-align: center; }
+.call-video .self { position: absolute; right: 8px; bottom: 8px; width: 28%; max-width: 140px; border-radius: 8px; border: 1px solid var(--esm); background: #111; }
+.call-video [hidden] { display: none; }
+.map-viewer { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 8px; padding: 12px; background: #000; }
+.map-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.map-canvas { flex: 1 1 0; min-height: 0; width: 100%; border-radius: var(--r); touch-action: none; }
+.map-line { margin: 0; min-height: 1.4em; }
+.map-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.map-tools [data-map="in"], .map-tools [data-map="out"] { min-width: 48px; font-size: 1.2em; }
+.map-source { margin: 0; }
+.safe-urgent { color: var(--coral); }
+
+/* Radar 2.0 (Block G): people placed by signal band, a pulse when someone appears, a sheet on tap. */
+.rnode { position: absolute; left: calc(50% + var(--x) * var(--rr, 120px)); top: calc(50% - 8px + var(--y) * var(--rr, 120px));
+  width: 76px; margin: -23px 0 0 -38px; display: grid; justify-items: center; gap: 3px; pointer-events: auto; z-index: 1;
+  font-size: var(--t1); font-weight: 600; line-height: 1.15; text-align: center; color: var(--tinta);
+  transition: left var(--d3) var(--salida), top var(--d3) var(--salida); }
+.rnode .g { width: 46px; height: 46px; border-radius: 50%; padding: 6px; background: var(--esm-sombra); color: var(--esm);
+  border: 2px solid var(--esm); transition: transform var(--d2) var(--salida), background var(--d2); }
+.rnode.new .g { border-style: dashed; background: var(--g1); color: var(--esm-claro); border-color: var(--esm-claro); }
+.rnode.closed .g { border-color: var(--g4); color: var(--tinta2); background: var(--g1); }
+.rnode.lan .g { outline: 3px solid var(--g3); outline-offset: 2px; }
+.rnode .l { background: #000b; padding: 1px 6px; border-radius: 5px; max-width: 76px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnode[aria-pressed=true] .g { transform: scale(1.16); background: var(--esm-hondo); }
+.rnode:active .g { transform: scale(.94); }
+.rnode.fresh .g { animation: rnode-in .9s var(--salida) both; }
+.rnode.busy .g { animation: rnode-busy 1.2s ease-in-out infinite; }
+@keyframes rnode-in { 0% { transform: scale(.4); opacity: 0; box-shadow: 0 0 0 0 rgb(28 201 142 / .55); }
+  60% { transform: scale(1.08); opacity: 1; box-shadow: 0 0 0 16px rgb(28 201 142 / 0); } 100% { transform: none; } }
+@keyframes rnode-busy { 50% { box-shadow: 0 0 0 8px rgb(28 201 142 / .25); } }
+.radar-sheet { background: var(--g2); border: 1px solid var(--g3); border-radius: var(--r); padding: 12px; display: grid; gap: 10px; animation: up var(--d2) var(--salida); }
+.radar-sheet .sub { display: block; white-space: normal; }
+@media (prefers-reduced-motion: reduce) { .rnode, .rnode .g, .radar-sheet { animation: none !important; transition: none !important; } }
+
+/* Onboarding (Block G): one short screen per step over the whole app, then the radar. */
+.onboard { position: fixed; inset: 0; z-index: 60; background: var(--negro); display: grid; place-items: center; overflow-y: auto;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+.ob-card { width: min(440px, 100%); display: grid; gap: 14px; }
+.ob-top { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.ob-dots { display: flex; gap: 6px; }
+.ob-dots i { flex: 1; height: 4px; border-radius: 2px; background: var(--g3); transition: background var(--d2); }
+.ob-dots i.on, .ob-dots i.done { background: var(--esm); }
+.ob-body { animation: up var(--d2) var(--salida); }
+.ob-body h1 { font-family: var(--f-titulo); font-size: var(--t4); line-height: 1.15; outline: none; }
+.ob-hero { width: 96px; height: 96px; margin: 8px 0; color: var(--esm); }
+.ob-hero svg { width: 100%; height: 100%; }
+.ob-list { display: grid; gap: 10px; padding-left: 1.1em; }
+.ob-perm { gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--g3); }
+.ob-perm .tx { display: grid; gap: 2px; flex: 1; }
+.ob-ok { color: var(--esm); width: 28px; height: 28px; }
+.ob-choice { display: grid; gap: 4px; text-align: left; padding: 12px 14px; border-radius: var(--r); border: 1px solid var(--g4);
+  background: none; color: var(--tinta); min-height: 44px; }
+.ob-choice[aria-checked=true] { border-color: var(--esm); background: var(--esm-sombra); }
+.checkline { display: flex; flex-direction: row; align-items: center; gap: 10px; min-height: 44px; }
+.checkline input { width: auto; min-width: auto; }
+@media (prefers-reduced-motion: reduce) { .ob-body, .ob-dots i { animation: none !important; transition: none !important; } }
+
+/* WESH Optical: show and scan QR codes. The code keeps a white quiet zone so any camera reads it. */
+.qr-sheet { position: fixed; inset: 0; z-index: 55; display: grid; place-items: center; padding: 16px; background: rgb(0 0 0 / .6); }
+.qr-card { width: min(420px, 100%); max-height: calc(100vh - 32px); overflow-y: auto; background: var(--g1); border: 1px solid var(--g3);
+  border-radius: var(--r); padding: 20px; color: var(--tinta); animation: up var(--d2) var(--salida); }
+.qr-card h2 { margin: 0; font-family: var(--f-titulo); flex: 1; }
+.qr-frame { display: grid; place-items: center; background: #fff; border-radius: 12px; padding: 8px; }
+.qr-svg { width: min(300px, 100%); height: auto; display: block; }
+.qr-camera { position: relative; border-radius: 12px; overflow: hidden; background: var(--negro); aspect-ratio: 4 / 3; }
+.qr-camera video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.qr-camera::after { content: ''; position: absolute; inset: 18%; border: 2px solid var(--esm); border-radius: 12px; pointer-events: none; }
+.qr-live { display: flex; gap: 8px; align-items: center; margin: 0; color: var(--esm-claro); font-size: var(--t2); }
+.qr-live:not([hidden])::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--coral); }
+.qr-actions { flex-wrap: wrap; }
+@media (prefers-reduced-motion: reduce) { .qr-card { animation: none !important; } }
+/* Fotos y audio dentro del chat */
+.media-img { display: block; padding: 0; margin: 0 0 4px; border: 0; background: var(--g2); border-radius: var(--r); overflow: hidden; cursor: zoom-in; }
+.media-img img { display: block; width: min(240px, 60vw); height: 180px; object-fit: cover; }
+.media-img img:not([src]), .media-img img[src=""] { visibility: hidden; }
+.aud { display: flex; align-items: center; gap: 8px; min-width: min(240px, 60vw); }
+.aud input[type=range] { flex: 1; accent-color: var(--esm); min-width: 80px; }
+.aud [data-audio-time] { font-variant-numeric: tabular-nums; white-space: nowrap; }
+#voice-bar .once { min-height: 36px; padding: 0 10px; }
+.viewer { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; background: rgba(0, 0, 0, .92); }
+.viewer img { max-width: 100%; max-height: calc(100% - 120px); object-fit: contain; }
+.viewer [data-viewer=close] { position: absolute; top: max(12px, env(safe-area-inset-top)); right: 12px; color: #fff; }
+.media-img { position: relative; }
+.media-img .play { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; pointer-events: none; }
+.media-img .play svg { width: 44px; height: 44px; padding: 10px; border-radius: 50%; background: rgba(0, 0, 0, .55); }
+.media-img .dur { position: absolute; right: 6px; bottom: 6px; padding: 1px 6px; border-radius: 6px; background: rgba(0, 0, 0, .6); color: #fff; font-size: 12px; font-variant-numeric: tabular-nums; }
+.album { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3px; width: min(260px, 64vw); margin-bottom: 4px; }
+.album .media-img { margin: 0; }
+.album .media-img img { width: 100%; height: auto; aspect-ratio: 1; }
+.album[data-count="3"] .media-img:first-child { grid-column: span 2; }
+.album[data-count="3"] .media-img:first-child img { aspect-ratio: 2; }
+.gallery-grid { grid-template-columns: repeat(3, 1fr); width: 100%; }
+.once-tile { display: grid; place-items: center; aspect-ratio: 1; color: var(--tinta2); }
+.once-photo { display: inline-flex; align-items: center; gap: 8px; }
+.wave { flex: 1; display: flex; align-items: center; gap: 2px; height: 32px; min-width: 96px; cursor: pointer; }
+.wave i { flex: 1; min-width: 2px; border-radius: 2px; background: var(--g4, #555); }
+.wave i.on { background: var(--esm); }
+.wave-empty { flex: 1; height: 2px; background: var(--g4, #555); }
+.aud .speed { min-height: 32px; padding: 0 8px; font-variant-numeric: tabular-nums; }
+.attach-menu { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.attach-menu .btn { display: inline-flex; align-items: center; gap: 6px; }
+.quote-thumb { width: 36px; height: 36px; object-fit: cover; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
+.quote-thumb[src=""] { display: none; }
+.viewer-stage { flex: 1 1 0; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 0; overflow: hidden; }
+.viewer-stage img, .viewer-stage video { max-width: 100%; max-height: 100%; object-fit: contain; }
+.viewer-bar { display: flex; align-items: center; gap: 12px; color: #fff; min-height: 48px; }
+.viewer .flip svg { transform: scaleX(-1); }
+.gallery { position: fixed; inset: 0; z-index: 40; overflow-y: auto; background: var(--g1, #0b0d0c); padding-bottom: env(safe-area-inset-bottom); }
+.gallery .hd { position: sticky; top: 0; z-index: 1; background: var(--g1, #0b0d0c); }
+.gallery-body { padding: 0 16px 24px; }
+.bub .scheduled { display: block; margin-top: 4px; }
+.comp-note:has(#schedule-at) { flex-wrap: wrap; }
+.map-streets { max-height: 40vh; overflow: auto; }

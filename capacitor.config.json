@@ -1,0 +1,6 @@
+{
+  "appId": "com.wesh.app",
+  "appName": "WESH",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}

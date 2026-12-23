@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'">
+  <title>Eliminar cuenta WESH / Delete WESH account</title>
+  <link rel="stylesheet" href="legal.css">
+  <script defer src="config.js"></script>
+  <script defer src="legal.js"></script>
+  <script defer src="delete-account.js"></script>
+</head>
+<body>
+<header><nav aria-label="Centro legal / Legal centre"><a href="index.html"><strong>WESH</strong></a><a href="privacy.html">Privacidad / Privacy</a><a href="terms.html">Términos / Terms</a></nav></header>
+<main>
+  <p class="banner" data-publication-gate>Servicio en línea pendiente de configuración y aprobación. / Online service pending configuration and approval.</p>
+  <h1>Eliminar cuenta WESH</h1>
+  <p lang="en">Delete your WESH account.</p>
+  <p>Si tienes una cuenta en línea, puedes solicitar su eliminación aquí sin instalar la aplicación. La eliminación de la cuenta y sus datos asociados es permanente. Abarca el perfil, los avatares almacenados, preferencias, datos de dispositivos vinculados, identidad pública vinculada, reportes asociados y aceptaciones de documentos. Los mensajes, identidades y otras copias guardados localmente requieren su propio procedimiento de borrado.</p>
+  <p lang="en">You can request deletion of your online account here without installing the app. The account and associated profile, avatars, preferences, linked devices, public identity links, reports and document acceptance records will be permanently deleted. Data and copies stored on devices require separate local removal.</p>
+  <form id="delete-form" autocomplete="off" method="post">
+    <fieldset id="delete-fields" disabled>
+      <label for="email">Correo electrónico / <span lang="en">Email address</span>
+        <input id="email" name="email" type="email" required maxlength="254" autocomplete="username">
+      </label>
+      <label for="password">Contraseña / <span lang="en">Password</span>
+        <input id="password" name="password" type="password" required maxlength="1024" autocomplete="current-password">
+      </label>
+      <label for="confirm">
+        <input id="confirm" type="checkbox" required>
+        Entiendo que la eliminación es permanente. / <span lang="en">I understand deletion is permanent.</span>
+      </label>
+      <button id="delete-submit" type="submit">Confirmar eliminación / Delete account</button>
+    </fieldset>
+    <p id="delete-status" role="status" aria-live="polite">Comprobando disponibilidad… / Checking availability…</p>
+  </form>
+  <noscript>Se requiere JavaScript para autenticar la solicitud de forma segura. / JavaScript is required to authenticate your request securely.</noscript>
+  <h2>¿No puedes acceder? / <span lang="en">Can't access your account?</span></h2>
+  <p>Solicita el código de recuperación y establece una nueva contraseña por este sitio. Después autentícate en el formulario de eliminación. Si no tienes acceso al correo, contacta con privacidad. Nunca envíes contraseñas por correo.</p>
+  <p lang="en">Request a recovery code and set a new password on this site. Then authenticate using the deletion form. If you cannot access your email account, contact privacy support. Never send passwords by email.</p>
+  <form id="recover-form" method="post">
+    <fieldset id="recover-fields" disabled>
+      <label>Correo electrónico / <span lang="en">Email address</span>
+        <input id="recover-email" type="email" required maxlength="254" autocomplete="username">
+      </label>
+      <button type="submit">Solicitar código / Request code</button>
+    </fieldset>
+  </form>
+  <form id="reset-form" method="post">
+    <fieldset id="reset-fields" disabled>
+      <label>Correo electrónico / <span lang="en">Email address</span>
+        <input id="reset-email" type="email" required maxlength="254" autocomplete="username">
+      </label>
+      <label>Código de recuperación / <span lang="en">Recovery code</span>
+        <input id="reset-code" type="text" required inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10">
+      </label>
+      <label>Nueva contraseña / <span lang="en">New password</span>
+        <input id="reset-password" type="password" required minlength="12" maxlength="1024" autocomplete="new-password">
+      </label>
+      <button type="submit">Cambiar contraseña / Change password</button>
+    </fieldset>
+    <p id="recover-status" role="status" aria-live="polite"></p>
+  </form>
+  <p class="contact"><strong>Responsable / Controller:</strong> <span data-controller>Pendiente de confirmación / To be confirmed</span><br><strong>Contacto / Contact:</strong> <a data-contact>Contacto pendiente / Contact to be confirmed</a></p>
+</main>
+</body>
+</html>

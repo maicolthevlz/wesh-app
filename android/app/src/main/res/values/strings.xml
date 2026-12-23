@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WESH</string>
+    <string name="title_activity_main">WESH</string>
+    <string name="package_name">com.wesh.app</string>
+    <string name="custom_url_scheme">com.wesh.app</string>
+    <string name="wesh_widget_description">Estado de Siempre conectado y mensajes por enviar, sin nombres ni contenido.</string>
+    <string name="wesh_tile_label">WESH</string>
+</resources>

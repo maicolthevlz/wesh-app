@@ -1,0 +1,28 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0a0e0c; color: #e5eee8; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+main { width: min(100% - 2.5rem, 46rem); margin: 3rem auto 4rem; }
+header { border-bottom: 1px solid #253c33; }
+nav { max-width: 46rem; margin: auto; display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 1rem; align-items: center; }
+nav strong { color: #70efae; font-size: 1.3rem; letter-spacing: .09em; }
+a { color: #92edb9; text-underline-offset: .22em; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #92edb9; outline-offset: 3px; }
+h1 { line-height: 1.1; font-size: clamp(2rem, 5vw, 2.9rem); }
+h2 { margin-top: 2rem; font-size: 1.4rem; }
+h3 { font-size: 1.1rem; margin-top: 1.75rem; }
+p, li { color: #c9d8d0; }
+.lang-divider { border-top: 1px solid #253c33; margin-top: 4rem; padding-top: 2rem; }
+.banner { background: #2a2418; border: 1px solid #8d7646; border-radius: .6rem; color: #ffe9ae; padding: .8rem 1rem; }
+.contact { background: #121d17; border: 1px solid #253c33; border-radius: .6rem; padding: 1rem; overflow-wrap: anywhere; }
+form { display: grid; gap: 1rem; background: #121d17; border: 1px solid #253c33; padding: 1.5rem; border-radius: .75rem; }
+label { display: block; font-weight: 600; }
+input:not([type=checkbox]) { display: block; width: 100%; border: 1px solid #52675a; border-radius: .4rem; background: #0a0e0c; color: #e5eee8; font: inherit; padding: .65rem; margin-top: .35rem; }
+input[type=checkbox] { accent-color: #92edb9; width: 1.2rem; height: 1.2rem; vertical-align: middle; margin-right: .6rem; }
+button { color: #111; background: #92edb9; font: inherit; font-weight: 700; border: 0; padding: .85rem; border-radius: .4rem; cursor: pointer; }
+button:disabled, input:disabled { opacity: .55; cursor: default; }
+#delete-status { min-height: 1.5em; margin: 0; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+@media (max-width: 450px) { main { margin: 1.5rem auto 3rem; } form { padding: 1rem; } }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 1rem; min-width: 0; }
+#delete-fields label:has(input[type=checkbox]) { font-weight: 400; }
+#recover-form { margin-bottom: .75rem; }

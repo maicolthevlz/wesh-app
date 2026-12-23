@@ -1,0 +1,2 @@
+# WESH: seller authorization list has not been configured.
+# Replace with the verified publisher-specific list downloaded from the Start.io portal before publication.

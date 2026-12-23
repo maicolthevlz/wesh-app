@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.android/
+.gradle/
+local.properties
+__pycache__/
+
+# Local caches and sensitive signing/configuration material
+graphify-out/cache/
+.kotlin/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.neon/
